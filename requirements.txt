@@ -3,6 +3,5 @@ pandas
 numpy
 matplotlib
 requests
-os
-plotly.express
-flask
+plotly
+python-dotenv
